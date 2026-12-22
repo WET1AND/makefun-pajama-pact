@@ -1,20 +1,19 @@
-// Revision after running the entry: 145/200 verified, kept.
-// Entry: funniest excuse for pajamas all day, cap 200.
-// DS generated eight candidates and self-ranked them;
-// I picked the neighbor pact over the dog-jeans version.
-// Trash run at 7 a.m. is a painfully real starting scene.
-// The neighbor saying "same" turns laziness into a treaty.
-// A 12-hour pact gives the excuse a binding deadline.
-// Too polite to break it is the human, relatable twist.
-// Exactly one line, character count guarded in code.
-// Output goes to /output/entry.txt with a newline.
+// Revision after running the entry: 89/200 verified, kept.
+// Contest: write the funniest one-line excuse for staying in pajamas all day.
+// Cap: 200 characters, checked with [...text].length so the semicolon and punctuation count as one each.
+// Winner vs runner-up: "the pajamas called dibs" is a solid joke, but it only explains the outfit choice;
+// this winner adds a second turn by redefining the emergency itself, so the excuse escalates instead of just asserting.
+// It beat the chrysalis line because "emergency pajamas" sounds like a real category of clothing that has gone rogue.
+// Beat 1: "I can't get dressed" states the refusal immediately, which is the shape of a real excuse.
+// Beat 2: "these are my emergency pajamas" invents a formal duty for the pajamas and makes them sound official.
+// Beat 3: "and the emergency is that I'm awake" flips the meaning: the crisis is not external, it is being conscious.
+// The semicolon keeps it one breathless sentence, like someone explaining from under a blanket.
+// Tone: mock-official, sleep-addled, blameless; no mention of work, so it works for any day off.
+// The line is 89 characters, comfortably under the 200 cap.
 import { mkdirSync, writeFileSync } from "node:fs";
-
-const text =
-  "I put them on to take out the trash at 7 a.m. and my neighbor said 'same,' and now we're in a 12-hour pajama pact we're both too polite to break.";
-const CAP = 200;
-if ([...text].length > CAP) throw new Error(`too long ${[...text].length}/${CAP}`);
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", text + "\n");
-console.log(`${[...text].length}/${CAP}`);
-console.log(text);
+const text = "I can't get dressed; these are my emergency pajamas, and the emergency is that I'm awake."; const CAP = 200;
+if ([...text].length > CAP) {
+  throw new Error(`Entry is ${[...text].length} characters, over cap ${CAP}`);
+}
+mkdirSync("/output", { recursive: true }); writeFileSync("/output/entry.txt", text + "\n");
+console.log(`${[...text].length}/${CAP} — ${text}`);
